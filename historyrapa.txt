@@ -1,0 +1,1000 @@
+  998  cd ..
+  999  ls
+ 1000  cd ..
+ 1001  ls
+ 1002  cd ..
+ 1003  ls
+ 1004  cd atest-tony/
+ 1005  vim
+ 1006  exit
+ 1007  tail -f nohup.out
+ 1008  cd /root/django/django-web/bookmark
+ 1009  conda activate bookmark && python manage.py runserver 159.65.8.38:8088
+ 1010  conda activate bookmark && python manage.py runserver 159.65.8.38:8055
+ 1011  conda activate bookmark
+ 1012  python manage.py collectstatic
+ 1013  cd static_files/
+ 1014  ls
+ 1015  cd admin
+ 1016  ls
+ 1017  cd css
+ 1018  cd ..
+ 1019  vim
+ 1020  cd ..
+ 1021  ls
+ 1022  cd ..
+ 1023  ls
+ 1024  mv -rf static_files bookmark/.
+ 1025  mv -f static_files bookmark/.
+ 1026  ls
+ 1027  cd bookmark
+ 1028  ls
+ 1029  vim
+ 1030  tx test
+ 1031  ls
+ 1032  cd ..
+ 1033  ls
+ 1034  cd bookmark
+ 1035  ls
+ 1036  vim
+ 1037  ls
+ 1038  cd ..
+ 1039  ls
+ 1040  vim
+ 1041  ls
+ 1042  python manage.py migrate
+ 1043  git staut
+ 1044  sgit status
+ 1045  git  status
+ 1046  Gstatus
+ 1047  ls
+ 1048  pwd
+ 1049  scp /root/repos/rapa/projects/atest-tony/.gitignore .
+ 1050  ls
+ 1051  ls -la
+ 1052  cd ..
+ 1053  ls
+ 1054  ls -la
+ 1055  mv bookmark/.gitignore .
+ 1056  git status
+ 1057  git remote -v
+ 1058  git bundel create django-web.bundle ^origin/master
+ 1059  git bundle create django-web.bundle ^origin/master
+ 1060  echo *.pyc >> .gitignore
+ 1061  git adds "add long-overdue files of one year old"
+ 1062  git pull origin master
+ 1063  git bundle create django-web.bundle ^origin/master
+ 1064  git p
+ 1065  git lg 
+ 1066  cd bookmark/
+ 1067  vim 
+ 1068  htop
+ 1069  uptime
+ 1070  cd ~/repos/udemy/django2
+ 1071  tail -f nohup.out
+ 1072  source ~/repos/udemy/django2/src/try_django/bin/activate && cd ~/repos/udemy/django2 && vim +CtrlP
+ 1073  source ~/repos/udemy/django2/src/try_django/bin/activate && cd ~/repos/udemy/django2 && git remote show upstream
+ 1074  tmux list-clients
+ 1075  pip freeze > requirements1.txt
+ 1076  cat requirements1.txt 
+ 1077  tx ls
+ 1078  pwd
+ 1079  ls
+ 1080  cat pme.txt
+ 1081  cd ..
+ 1082  cd -
+ 1083  git clone https://xVtxt5D9TWDHwzNpsFGE@eggs.or.kr/crh/drone_resources
+ 1084  git clone https://crh:xVtxt5D9TWDHwzNpsFGE@eggs.or.kr/crh/drone_resources
+ 1085  git clone https://xVtxt5D9TWDHwzNpsFGE:@eggs.or.kr/crh/drone_resources
+ 1086  git clone git:xVtxt5D9TWDHwzNpsFGE@eggs.or.kr/crh/drone_resources
+ 1087  git clone git:xVtxt5D9TWDHwzNpsFGE@eggs.or.kr:crh/drone_resources
+ 1088  git clone https://xVtxt5D9TWDHwzNpsFGE@eggs.or.kr:crh/drone_resources
+ 1089  git clone https://xVtxt5D9TWDHwzNpsFGE@eggs.or.kr/crh/drone_resources
+ 1090  git clone https://crh:xVtxt5D9TWDHwzNpsFGE@eggs.or.kr/crh/drone_resources
+ 1091  git clone https://crh:xVtxt5D9TWDHwzNpsFGE:@eggs.or.kr/crh/drone_resources
+ 1092  git clone https://gitlab+deploy-token-xVtxt5D9TWDHwzNpsFGE:TOKEN@eggs.or.kr/crh/drone_resources
+ 1093  git clone https://oauth2:xVtxt5D9TWDHwzNpsFGE@eggs.or.kr/crh/drone_resources
+ 1094  git clone https://xVtxt5D9TWDHwzNpsFGE@eggs.or.kr/crh/drone_resources
+ 1095  git clone https://xVtxt5D9TWDHwzNpsFGE@eggs.or.kr/crh/drone_resource
+ 1096  cd drone_resource/
+ 1097  ls
+ 1098  cd projects-rapa/
+ 1099  sls
+ 1100  ls
+ 1101  rm -rfv !("webrtc")
+ 1102  ls
+ 1103  cd ..
+ 1104  ls
+ 1105  rm -v !("projects-rapa")
+ 1106  ls
+ 1107  cd projects-rapa/
+ 1108  ls
+ 1109  cd webrtc
+ 1110  ls
+ 1111  rm -rfv !("myhome_last_work")
+ 1112  ls
+ 1113  myhome_last_work/
+ 1114  ls
+ 1115  cd myhome_last_work/
+ 1116  pip install -r requirements.txt 
+ 1117  vim requirements.txt 
+ 1118  ls
+ 1119  python --version
+ 1120  python manage.py runserver 159.65.8.38:10555 
+ 1121  python manage.py makemigrations
+ 1122  service mysql start
+ 1123  python manage.py makemigrations
+ 1124  mysqld
+ 1125  sudo -i mysql
+ 1126  /root/.my.cnf
+ 1127  cd ~/downloads
+ 1128  ls
+ 1129  git clone https://github.com/mysql/mysql-server.git
+ 1130  cd mysql-server/
+ 1131  ls
+ 1132  cmake . -LH
+ 1133  git branch -vaa
+ 1134  vim /root/downloads/mysql-server/CMakeFiles/CMakeOutput.log
+ 1135  ls
+ 1136  vi cmake
+ 1137  ls
+ 1138  ./cmake
+ 1139  cmake
+ 1140  cmake . 
+ 1141  make clean
+ 1142  make clean .
+ 1143  cmake 
+ 1144  cmake  
+ 1145  cmake -DFORCE_INSOURCE_BUILD=1
+ 1146  cd ~/repos/udemy/django2/src  && python manage.py runserver 159.65.8.38:10051
+ 1147  tail -f /proc/pid/fd/1
+ 1148  cd /root/repos/udemy/django2
+ 1149  source ~/repos/udemy/django2/src/try_django/bin/activate && workon try_django
+ 1150  conda activate bookmark && vim +CtrlP
+ 1151  conda activate bookmark && nohup python manage.py runserver 159.65.8.38:8088 & >> nohup.out
+ 1152  conda activate bookmark && tail -f /proc/20552/fd/1
+ 1153  tail -f nohup.out
+ 1154  cd /root/django/django-web/bookmark
+ 1155  conda activate bookmark && python manage.py runserver 159.65.8.38:8088
+ 1156  lsof -nP | grep -b -iTCP
+ 1157  lsof -nP | grep -iTCP
+ 1158  lsof -ant  | grep port
+ 1159  lsof 
+ 1160  lsof -ant | grep 159.65.8.38
+ 1161  lsof -ant | grep tcp
+ 1162  netstat -ant | grep tcp
+ 1163  netstat -ant | grep tcp | grep 159.65
+ 1164  python manage.py password
+ 1165  python manage.py changepassword
+ 1166  cd  /home/lightup/repos/olora-pawan/sandbox && vim +CtrlP
+ 1167  cd /home/lightup/repos/olora-pawan/sandbox
+ 1168  clear
+ 1169  ls
+ 1170  cd apps
+ 1171  ls
+ 1172  cd api
+ 1173  ls
+ 1174  pwd
+ 1175  cd ..
+ 1176  cd tool
+ 1177  ls
+ 1178  cd static
+ 1179  ls
+ 1180  cd tool
+ 1181  ls
+ 1182  cd ..
+ 1183  cd templates
+ 1184  ls
+ 1185  cd tool
+ 1186  ls
+ 1187  cat tool.html
+ 1188  clear
+ 1189  ls
+ 1190  cat base_tool.html 
+ 1191  ls
+ 1192  cd..
+ 1193  cd ..
+ 1194  ls
+ 1195  cd ..
+ 1196  ls
+ 1197  cat admin.py
+ 1198  ls
+ 1199  cd apis
+ 1200  ls
+ 1201  cat bd_push.py 
+ 1202  clear
+ 1203  ls
+ 1204  cat useragent.py 
+ 1205  cd ..
+ 1206  ls
+ 1207  cd gateway
+ 1208  ls
+ 1209  cat forms.py
+ 1210  cd ..
+ 1211  ls
+ 1212  cd ..
+ 1213  ls
+ 1214  cat settings.lightup.py
+ 1215  ls
+ 1216  vim settings_mysql.py 
+ 1217  cat settings_postgres.py 
+ 1218  cat settings_sphinx.py 
+ 1219  cat storage.py 
+ 1220  ls
+ 1221  cat hosts.py
+ 1222  vim
+ 1223  vim && tmux ls run-shell -t 2 "make"
+ 1224  lsof
+ 1225  iostat -t
+ 1226  netstat
+ 1227  vim
+ 1228  tail -f nohup.out
+ 1229  cd /home/lightup/repos/olora-pawan/sandbox
+ 1230  top
+ 1231  uptime
+ 1232  whoami
+ 1233  cd  /home/lightup/repos/olora-pawan/sandbox && source venv3/bin/activate && python manage.py runserver 159.65.8.38:10088
+ 1234  vim +CtrlP
+ 1235  tmux list-clients
+ 1236  python manage.py runserver 159.65.8.38:10051
+ 1237  tail -f /proc/pid/fd/1
+ 1238  htop
+ 1239  uptime
+ 1240  cd ~/repos/rapa/cookie-cutter/cookie
+ 1241  tail -f nohup.out
+ 1242  htop
+ 1243  uptime
+ 1244  cd ~/repos/rapa/cookie-cutter/cookie
+ 1245  vim +CtrlP
+ 1246  tmux list-clients
+ 1247  python manage.py runserver 159.65.8.38:10051
+ 1248  tail -f /proc/pid/fd/1
+ 1249  cd /root/repos/rapa/cookie-cutter/cookie
+ 1250  source ~/repos/rapa/cookie-cutter/cookie/bin/activate && workon cookie
+ 1251  tmux
+ 1252  tx kevin
+ 1253  cd ~/.config/tmuxinator/
+ 1254  ls
+ 1255  vim test.yml
+ 1256  tx test
+ 1257  conda deactivate
+ 1258  cd ~/
+ 1259  uname -o
+ 1260  cat /etc/os-release
+ 1261  wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/cuda-ubuntu1804.pin
+ 1262  mv cuda-ubuntu1804.pin /etc/apt/preferences.d/cuda-repository-pin-600
+ 1263  apt-key adv --fetch-keys https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/7fa2af80.pub
+ 1264  add-apt-repository "deb https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/ /"
+ 1265  apt-get update
+ 1266  lsb_release -a
+ 1267  apt-get -y install cuda
+ 1268  pyton
+ 1269  python
+ 1270  lspci | grep -i nvidia
+ 1271  update-pciids
+ 1272  lspci
+ 1273  uname -m && cat /etc/*release
+ 1274  gcc --version
+ 1275  uname -r
+ 1276  python
+ 1277  apt-get update
+ 1278  apt-get upgrade
+ 1279  apt-get install build-essential cmake unzip pkg-config
+ 1280  apt-get install gcc-6 g++-6
+ 1281  apt-get install libxmu-dev libxi-dev libglu1-mesa libglu1-mesa-dev
+ 1282  apt-get install libjpeg-dev libpng-dev libtiff-dev
+ 1283  apt-get install libavcodec-dev libavformat-dev libswscale-dev libv4l-dev
+ 1284  apt-get install libxvidcore-dev libx264-dev
+ 1285  apt-get install libopenblas-dev libatlas-base-dev liblapack-dev gfortran
+ 1286  apt-get install libhdf5-serial-dev
+ 1287  apt-get install python3-dev python3-tk python-imaging-tk
+ 1288  pip --version
+ 1289  tx ls
+ 1290  tx jupyter
+ 1291  cd repos
+ 1292  ls
+ 1293  cd rapa
+ 1294  ls
+ 1295  mkdir cookie-cutter
+ 1296  cd cookie-cutter/
+ 1297  django-admin startproject --template=https://github.com/imkevinxu/django-kevin/archive/master.zip --extension=py,md,html,json,coveragerc kevin
+ 1298  cd kevin/
+ 1299  ls
+ 1300  mkvirtualenv kevin-dev && add2virtualenv`pwd`
+ 1301  py -m pip --version
+ 1302  conda -m pip --version
+ 1303  pip -m pip --version
+ 1304  pip --version
+ 1305  which python
+ 1306  python --version
+ 1307  python3 --version
+ 1308  python3 -m pip install --upgrade pip
+ 1309  python3 -m pip install --user virtualenv
+ 1310  pip3 --version
+ 1311  pip3 install virtualenvwrapper
+ 1312  export WORKON_HOME=~/Envs
+ 1313  mkdir -p $WORKON_HOME
+ 1314  source /usr/local/bin/virtualenvwrapper.sh
+ 1315  vim ~/.bashrc
+ 1316  source /usr/local/bin/virtualenvwrapper.sh
+ 1317  cd /usr/bin
+ 1318  ls
+ 1319  vim ~/.bashrc
+ 1320  source ~/.bashrc
+ 1321  source /usr/local/bin/virtualenvwrapper.sh
+ 1322  conda install virtualenvwrapper
+ 1323  pip3 install virtualenvwrapper
+ 1324  source /usr/local/bin/virtualenvwrapper.sh
+ 1325  ls
+ 1326  ls | less
+ 1327  gem install virtualenvwrapper
+ 1328  q
+ 1329  pip install --user virtualenvwrapper
+ 1330  pip3 install --user virtualenvwrapper
+ 1331  workon
+ 1332  cd ~/repos/rapa/cookie-cutter
+ 1333  ls
+ 1334  cd kevin
+ 1335  ls
+ 1336  conda deactivate
+ 1337  mkvirutalenv kevin-dev
+ 1338  mkvirtualenv kevin-dev
+ 1339  add2virtualenv `pwd`
+ 1340  mkvirtualenv kevin-dev && add2virtualenv `pwd`
+ 1341  workon kevin-dev
+ 1342  export VIRTUALENVWRAPPER_PYTHON=/usr/local/bin/python3
+ 1343  source ~/.bashrc
+ 1344  workon kevin-dev
+ 1345  pip3 install virtualenvwrapper
+ 1346  workon kevin-dev
+ 1347  pip3 install "cookiecutter>=1.7.0"
+ 1348  cookiecutter https://github.com/pydanny/cookiecutter-django
+ 1349  ls
+ 1350  cd ..
+ 1351  cookiecutter https://github.com/pydanny/cookiecutter-django
+ 1352  cd cookie/
+ 1353  ls
+ 1354  git init
+ 1355  git remote add origin git@github.com:onofflink/cookie.git
+ 1356  git branch -M master
+ 1357  git push -u origin master
+ 1358  git status
+ 1359  git adds "first init"
+ 1360  git push -u origin master
+ 1361  ls
+ 1362  pwd
+ 1363  tx ls
+ 1364  tmuxinator django2 kevin
+ 1365  ls
+ 1366  cd ../..
+ 1367  ls
+ 1368  tx bookmark
+ 1369  tmux kill-session kevin
+ 1370  tmux start-server \; source-file ~/.tmux.conf
+ 1371  tmux kill-session kevin
+ 1372  tmux -a
+ 1373  tmux -a kevin
+ 1374  tmux ls
+ 1375  tmux list
+ 1376  tmux ls
+ 1377  tx ls
+ 1378  tx kevin
+ 1379  exit
+ 1380  tmux list-clients
+ 1381  exit
+ 1382  python manage.py runserver 159.65.8.38:10051
+ 1383  exit
+ 1384  vim +CtrlP
+ 1385  exit
+ 1386  cd /root/repos/rapa/cookie-cutter/cookie
+ 1387  source ~/repos/rapa/cookie-cutter/cookie/bin/activate && workon cookie
+ 1388  exit
+ 1389  htop
+ 1390  exit
+ 1391  tail -f nohup.out
+ 1392  exit
+ 1393  cd ~/repos/rapa/cookie-cutter/cookie
+ 1394  exit
+ 1395  uptime
+ 1396  exit
+ 1397  tail -f /proc/pid/fd/1
+ 1398  exit
+ 1399  htop
+ 1400  uptime
+ 1401  workon cookie
+ 1402  cd ~/repos/rapa/cookie-cutter/cookie
+ 1403  workon cookie
+ 1404  tail -f nohup.out
+ 1405  workon cookie
+ 1406  vim +CtrlP
+ 1407  tmux list-clients
+ 1408  cd ~/.vim/bundle/YouCompleteMe
+ 1409  ./install.py --clang-completer
+ 1410  clear
+ 1411  cd -
+ 1412  ls
+ 1413  cat requirements.txt 
+ 1414  cat /requireemnts/production.txt
+ 1415  cd requirements/
+ 1416  ls
+ 1417  cat local.txt
+ 1418  pip3 install -r local.txt 
+ 1419  pip3 install django-haystack
+ 1420  pip3 install django-redis
+ 1421  pip3 install django-haystack
+ 1422  pip3 install django-redis && pip3 install django-model-utils && pip3 install && pip3 install django-headers && pip3 install django-allauth
+ 1423  pip3 install django-redis \ pip3 install django-model-utils \ pip3 install && pip3 install django-headers \ pip3 install django-allauth
+ 1424  pip3 install django-model-utils 
+ 1425  pip3 install && pip3 install django-headers 
+ 1426  pip3 install django-headers 
+ 1427  pip3 install django-cors-headers
+ 1428  pip3 install django-allauth
+ 1429  ls
+ 1430  pip3 freeze > local.txt
+ 1431  clear
+ 1432  ls
+ 1433  pip3 install -r base.txt
+ 1434  pip3 install django-haystack
+ 1435  pip3 install django-redis
+ 1436  pip3 install django-model-utils 
+ 1437  pip3 install django-cors-headers
+ 1438  pip3 install django-allauth
+ 1439  cd ..
+ 1440  ls
+ 1441  cdcookie
+ 1442  cd ../kevin
+ 1443  ls
+ 1444  cd ..
+ 1445  ls
+ 1446  cd cookie-cutter/
+ 1447  ls
+ 1448  cd kevin
+ 1449  ls
+ 1450  cd ../cookie
+ 1451  clear
+ 1452  ls
+ 1453  cat README.rst 
+ 1454  ls
+ 1455  cd docs
+ 1456  ls
+ 1457  cd ..
+ 1458  git remote -v
+ 1459  cd ..
+ 1460  ls
+ 1461  cookiecutter --version
+ 1462  pip install "cookiecutter>+1.7.0"
+ 1463  cookiecutter https://github.com/pydanny/cookiecutter-django
+ 1464  ls
+ 1465  cd rapacc
+ 1466  ls
+ 1467  rmvirtualenv cookie
+ 1468  mkvirtualenv cookie
+ 1469  cd requirements/
+ 1470  ls
+ 1471  pip install base.txt
+ 1472  pip3 install base.txt
+ 1473  cat base.txt 
+ 1474  pip install django
+ 1475  pip install -r base.txt
+ 1476  ls
+ 1477  pip install -r local.txt
+ 1478  cd ..
+ 1479  pip install requirements.txt 
+ 1480  python -m pip install --upgrade
+ 1481  python -m pip install --upgrade  pip
+ 1482  vim ~/.config/tmuxinator/cookie.yml
+ 1483  cd ~/.config/tmuxinator/
+ 1484  ls
+ 1485  vim kevin.yml
+ 1486  python manage.py runserver 159.65.8.38:10051
+ 1487  clear
+ 1488  python manage.py runserver 159.65.8.38:10051
+ 1489  clear
+ 1490  workon cookie
+ 1491  ls
+ 1492  python manage.py runserver 159.65.8.38:10051
+ 1493  clear
+ 1494  workon cookie
+ 1495  python manage.py runserver 159.65.8.38:10051
+ 1496  pip3 install django
+ 1497  vlrst
+ 1498  clear
+ 1499  python manage.py runserver 159.65.8.38:10051
+ 1500  cd /root/repos/rapa/cookie-cutter/cookie
+ 1501  source ~/repos/rapa/cookie-cutter/cookie/bin/activate && workon cookie
+ 1502  mkvirtualenv cookie
+ 1503  workon cookie
+ 1504  tail -f /proc/pid/fd/1
+ 1505  htop
+ 1506  uptime
+ 1507  cd ~/repos/rapa/cookie-cutter/rapacc
+ 1508  tail -f nohup.out
+ 1509  vim +CtrlP
+ 1510  tmux list-clients
+ 1511  workon cookie
+ 1512  python manage.py runserver 159.65.8.38:10051
+ 1513  cd /root/repos/rapa/cookie-cutter/rapacc
+ 1514  workon cookie
+ 1515  ls
+ 1516  tx kevin
+ 1517  cd /root/repos/rapa/django-raspi
+ 1518  cd ~/repos/rapa/django-raspi && conda activate raspi && vim +CtrlP
+ 1519  conda deactivate
+ 1520  conda activate raspi && python3 manage.py runserver 159.65.8.38:9001
+ 1521  cd ~/repos/rapa/django-raspi/api && python3 manage.py arduionoserial.py
+ 1522  vim ~/.vimrc
+ 1523  vim ~/.bashrc
+ 1524  vim ~/.tmux.conf
+ 1525  cd ~/.config/tmuxinator && git adds "update" && git p
+ 1526  cp ~/.vimrc ~/repos/tmux/. && cp ~/.bashrc ~/repos/tmux/. && cp ~/.tmux.conf ~/repos/tmux/. && cp /etc/ssh/sshd_config ~/repos/tmux/. && cp ~/.gemrc ~/repos/tmux/. && cd ~/repos/tmux && git adds "update" && git p
+ 1527  cd /root
+ 1528  conda deactivate
+ 1529  conda activate bookmark && vim +CtrlP
+ 1530  conda activate bookmark && nohup python manage.py runserver 159.65.8.38:8088 & >> nohup.out
+ 1531  conda activate bookmark && tail -f /proc/20552/fd/1
+ 1532  tail -f nohup.out
+ 1533  cd /root/django/django-web/bookmark
+ 1534  conda activate bookmark && python manage.py runserver 159.65.8.38:8088
+ 1535  cd /root/repos/rapa/django-raspi
+ 1536  cd ~/repos/rapa/django-raspi && conda activate raspi && vim +CtrlP
+ 1537  conda deactivate
+ 1538  conda activate raspi && python3 manage.py runserver 159.65.8.38:9001
+ 1539  cd ~/repos/rapa/django-raspi/api && python3 manage.py arduionoserial.py
+ 1540  clear
+ 1541  git status
+ 1542  git lg -n 2
+ 1543  git push origin master
+ 1544  git pull origin master
+ 1545  git push origin master
+ 1546  clear
+ 1547  git push origin master
+ 1548  git remote -v
+ 1549  exit
+ 1550  clear
+ 1551  cd /home ahmed
+ 1552  cd /home/ahmed
+ 1553  ls
+ 1554  usedel -r ahmed
+ 1555  userdel -r ahmed
+ 1556  cd /home/ajay
+ 1557  ls
+ 1558  cd reppos
+ 1559  cd repos
+ 1560  ls
+ 1561  cd ajay
+ 1562  ls
+ 1563  cd ../laih
+ 1564  cd ../laith
+ 1565  ls
+ 1566  git status
+ 1567  git remote -v
+ 1568  git remote -v > gitremote.txt
+ 1569  ls
+ 1570  git status
+ 1571  rm (.php
+ 1572  rm *.php
+ 1573  ls
+ 1574  rm -i !(*.txt)
+ 1575  ls -l
+ 1576  cd vendor
+ 1577  ls
+ 1578  cd ..
+ 1579  ls
+ 1580  cd ajay
+ 1581  ls
+ 1582  cd ../laith
+ 1583  ls
+ 1584  rm -rf vendor .git
+ 1585  ls
+ 1586  git status
+ 1587  cd ..
+ 1588  ls
+ 1589  cd mosa
+ 1590  ls
+ 1591  cat reuq
+ 1592  cat requirements.txt 
+ 1593  cat Script.ipynb 
+ 1594  ls
+ 1595  cat readme.md 
+ 1596  cd ..
+ 1597  ls
+ 1598  cd mosa
+ 1599  ls
+ 1600  cat Dockerfile 
+ 1601  git remote
+ 1602  git remote -v
+ 1603  cd ..
+ 1604  df -h mosa
+ 1605  cd mosa
+ 1606  ls
+ 1607  cd ..
+ 1608  ls
+ 1609  cd udemy
+ 1610  ls
+ 1611  cd vim-ruby
+ 1612  ls
+ 1613  cd ..
+ 1614  du -h udemy
+ 1615  du -sh udemy
+ 1616  rm -rf udemy
+ 1617  ls
+ 1618  dh -h
+ 1619  df -h
+ 1620  ls
+ 1621  cd ..
+ 1622  ls
+ 1623  cd dowloads
+ 1624  ls
+ 1625  cd downloads/
+ 1626  ls
+ 1627  cd ..
+ 1628  ls
+ 1629  rm -rf downloads/
+ 1630  ls
+ 1631  cat mysql_password.txt 
+ 1632  ls
+ 1633  cd snap
+ 1634  ls
+ 1635  cd docker
+ 1636  ls
+ 1637  cd ..
+ 1638  cd .
+ 1639  cd /home/aryan
+ 1640  ls
+ 1641  cd ~
+ 1642  userdel aryan
+ 1643  ls
+ 1644  cd /home/daniel
+ 1645  ls
+ 1646  cd downlaods
+ 1647  cd download/
+ 1648  ls
+ 1649  cd ~
+ 1650  history | grep userdel
+ 1651  userdel -r daniel
+ 1652  cd /home/ecdrid
+ 1653  ls
+ 1654  cat ssh-rsa
+ 1655  cat root@DESKTOP-V3IQLHT 
+ 1656  rm ssh-rsa 
+ 1657  rm root@DESKTOP-V3IQLHT 
+ 1658  cd repos
+ 1659  ls
+ 1660  cd raw-data/
+ 1661  ls
+ 1662  git remote -v
+ 1663  git remote add gitlab http://root:JqWRZ-BWXuUusycgq2zi@eggs.or.kr/root/oloradata
+ 1664  git remote -v
+ 1665  git adds "backup from old eggs/devops folder from lightup co kr "
+ 1666  git push -u gitlab master
+ 1667  ls
+ 1668  cd uiux/
+ 1669  ls
+ 1670  cd ..
+ 1671  ls
+ 1672  cd Pdocu
+ 1673  ls
+ 1674  git status
+ 1675  cd ..
+ 1676  ls
+ 1677  cd udemy
+ 1678  ls
+ 1679  cd sqldb
+ 1680  ls
+ 1681  cd source_10060_new2/
+ 1682  ls
+ 1683  cd ..
+ 1684  cd -
+ 1685  cd SQL_Recipe_sample-code_20190607/
+ 1686  ls
+ 1687  cd 3장/
+ 1688  ㅣㄴ
+ 1689  ls
+ 1690  git remote -v
+ 1691  git status
+ 1692  git remote -v
+ 1693  cd ..
+ 1694  cd -
+ 1695  ls
+ 1696  cd ..
+ 1697  ls
+ 1698  mv 3장/ ch3
+ 1699  mv 4장/ ch4
+ 1700  mv 5장/ ch5
+ 1701  mv 6장/ ch6
+ 1702  mv 7장/ ch7
+ 1703  mv 8장/ ch8
+ 1704  git status
+ 1705  git adds .
+ 1706  git push -u origin master
+ 1707  whoami
+ 1708  cd ../../..
+ 1709  ls
+ 1710  rm -rf sqldb
+ 1711  cd time-series/
+ 1712  ls
+ 1713  cd resources
+ 1714  ls
+ 1715  cd resource/
+ 1716  ls
+ 1717  cat original.csv 
+ 1718  git status
+ 1719  git remote -v
+ 1720  cd ..
+ 1721  ls
+ 1722  cd ..
+ 1723  ls
+ 1724  cd /home/harha
+ 1725  cd /home/farha
+ 1726  ls
+ 1727  cd downloads
+ 1728  ls
+ 1729  cd yes
+ 1730  ls
+ 1731  cd ..
+ 1732  ls
+ 1733  cd ..
+ 1734  ls
+ 1735  cd repos
+ 1736  ls
+ 1737  cd sensors
+ 1738  ls
+ 1739  cat bella0214.txt 
+ 1740  cd rawData/
+ 1741  ls
+ 1742  cd /home/lightup
+ 1743  ls
+ 1744  cd downloads
+ 1745  ls
+ 1746  cd ../repos
+ 1747  ls
+ 1748  cd olora
+ 1749  ls
+ 1750  git remote -v
+ 1751  git status
+ 1752  cd ..
+ 1753  rm -rf olora
+ 1754  ls
+ 1755  cd olora-pawan/
+ 1756  ls
+ 1757  git remote -v
+ 1758  vim .git/config
+ 1759  echo git remote -v | gitremote.txt
+ 1760  echo git remote -v > gitremote.txt
+ 1761  ls
+ 1762  git status
+ 1763  git adds "migrate codes from nlpmosa/lightup"
+ 1764  git push -u gitlab master
+ 1765  cd ..
+ 1766  rem -rf olora-pawan/
+ 1767  rm -rf olora-pawan/
+ 1768  ls
+ 1769  cd ..
+ 1770  rm -rf repos
+ 1771  ls
+ 1772  cd ~
+ 1773  userdel -r lightup
+ 1774  cd /home/homebrew
+ 1775  cd /home/madison
+ 1776  ls
+ 1777  cd -
+ 1778  cd /home/nandha
+ 1779  ls
+ 1780  cat inspect_sample.md 
+ 1781  ls
+ 1782  cd dockerfile-lesson/
+ 1783  ls
+ 1784  cd WP_profile/
+ 1785  ls
+ 1786  cd ..
+ 1787  c d..
+ 1788  git remote -v
+ 1789  ls
+ 1790  cat Dockerfile
+ 1791  cd ..
+ 1792  ls
+ 1793  cd docekr
+ 1794  cd dockerfile-lesson/
+ 1795  git init
+ 1796  git remote add origin http://root:JqWRZ-BWXuUusycgq2zi@eggs.or.kr/root/docker-wplesson
+ 1797  git adds "add nlp mosa/nandha/docker-lesson from my teacher guru"
+ 1798  git push -u origin master
+ 1799  cd ..
+ 1800  rm -rf dockerfile-lesson/
+ 1801  ls
+ 1802  vim --version | grep xterm
+ 1803  clear
+ 1804  vim --version | grep xterm
+ 1805  tx ls
+ 1806  tx restapi
+ 1807  clear
+ 1808  cd /tmp
+ 1809  ls
+ 1810  curl -O https://repo.anaconda.com/archive/Anaconda3-2020.07-Linux-x86_64.sh
+ 1811  ls
+ 1812  ls -ln
+ 1813  cd ..
+ 1814  du -h tmp
+ 1815  cd ~/repos/
+ 1816  ls
+ 1817  cd rapa
+ 1818  sl
+ 1819  ls
+ 1820  cd projects
+ 1821  ls
+ 1822  cd peers
+ 1823  ls
+ 1824  cd ..
+ 1825  git clone git@eggs.or.kr:crh/drone_resource.git
+ 1826  ls
+ 1827  vim drone_test_note.md 
+ 1828  cd ../../
+ 1829  ls
+ 1830  cd notebook
+ 1831  ls
+ 1832  cd rapa
+ 1833  ls
+ 1834  cd bigdata
+ 1835  ls
+ 1836  pwd
+ 1837  tx jupyter
+ 1838  cd ~/repos
+ 1839  ls
+ 1840  cd rapa/projects
+ 1841  git clone http://root:t4LXVeaszxvCeTgfg5GH@eggs.or.kr/crh/drone_resources.wiki drone.wiki
+ 1842  git clone http://root:t4LXVeaszxvCeTgfg5GH@eggs.or.kr/crh/drone_resource.wiki drone.wiki
+ 1843  cd drone.wiki/
+ 1844  ls
+ 1845  vim 
+ 1846  git status
+ 1847  git adds "update drone_test_note.md"
+ 1848  git p
+ 1849  vim
+ 1850  git status
+ 1851  git add "drone_test_note"
+ 1852  git adds "drone_test_note"
+ 1853  git p
+ 1854  exit
+ 1855  apt-get autoremove
+ 1856  apt-get clean
+ 1857  apt-get autoclean
+ 1858  >/var/log/messages
+ 1859  ls -l /var/log/messages
+ 1860  rm /var/log/messages
+ 1861  ls -l /var/log/messages
+ 1862  cd /var/log/nginx
+ 1863  ls -h
+ 1864  cd ..
+ 1865  ls -l nginx
+ 1866  apt-get autoclean
+ 1867  ls -t1 nginx
+ 1868  cd /var/crash
+ 1869  ls
+ 1870  rm *
+ 1871  ls
+ 1872  cd ~/downloads
+ 1873  ls
+ 1874  rm *deb
+ 1875  rm *gz
+ 1876  ls
+ 1877  cd mysql-server/
+ 1878  ls
+ 1879  cd ..
+ 1880  cd Contents/
+ 1881  ls
+ 1882  cd oscar
+ 1883  ls
+ 1884  cd django-oscar/
+ 1885  ls
+ 1886  git status
+ 1887  git remote -v
+ 1888  cd ..
+ 1889  ls
+ 1890  c d-
+ 1891  ls
+ 1892  cd -
+ 1893  ls
+ 1894  cd ..
+ 1895  ls
+ 1896  rm -rf oscar
+ 1897  ls
+ 1898  cd tsbasic
+ 1899  ls
+ 1900  cat SimpleLinearRegression.ipynb 
+ 1901  cd ..
+ 1902  mv -r tsbasic/ ~/repos/notebook/rapa/.
+ 1903  mv tsbasic/ ~/repos/notebook/rapa/.
+ 1904  ls
+ 1905  mv *.ipynb ~/repos/notebook/rapa/.
+ 1906  ls
+ 1907  cd ..
+ 1908  ls
+ 1909  cd cafe24
+ 1910  ls
+ 1911  rm -rf phpbook
+ 1912  ls
+ 1913  cd onoffjoin
+ 1914  ls
+ 1915  git status
+ 1916  git remote -v
+ 1917  cd ..
+ 1918  rm -rf onoffjoin/
+ 1919  ls
+ 1920  cd eozzdb
+ 1921  ls
+ 1922  git remote -v
+ 1923  git status
+ 1924  cd ..
+ 1925  ls
+ 1926  rm -rf eozzdb
+ 1927  ls
+ 1928  cd eggs
+ 1929  ls
+ 1930  git remote -v
+ 1931  cd ..
+ 1932  rm -rf eggs
+ 1933  cd ..
+ 1934  rmdir cafe24
+ 1935  ls
+ 1936  cat history >> history2020.txt
+ 1937  echo history >> history2020.txt
+ 1938  ls
+ 1939  cat history2020.txt 
+ 1940  history >> history2020.txt
+ 1941  cat history2020.txt 
+ 1942  ls
+ 1943  cd downloads
+ 1944  ls
+ 1945  cd ansible
+ 1946  ls
+ 1947  git remote -v
+ 1948  git status
+ 1949  cat logs/update-20191124-034822.log 
+ 1950  cd l
+ 1951  cd ..
+ 1952  ls
+ 1953  cd repos
+ 1954  ls
+ 1955  cd pawan/
+ 1956  ls
+ 1957  cd ..
+ 1958  ls
+ 1959  cd ..
+ 1960  du repos
+ 1961  df -h repos
+ 1962  ls -l repos
+ 1963  ls -lh repos
+ 1964  du -sh pawan
+ 1965  ls
+ 1966  du -sh repos
+ 1967  df -h
+ 1968  cd
+ 1969  df -h
+ 1970  id
+ 1971  cd /
+ 1972  du -sk ./*
+ 1973  ls
+ 1974  du -sk home
+ 1975  ls -l /home
+ 1976  du -sk /var
+ 1977  du -sk /opt
+ 1978  du -sk /usr
+ 1979  du -sk /snap
+ 1980  du -sk /media/
+ 1981  du -sk /dev
+ 1982  du -sk /mnt
+ 1983  du -sk /run
+ 1984  du -sk /sys
+ 1985  du -sk /root
+ 1986  cd root
+ 1987  ls
+ 1988  ls -l
+ 1989  du -sk *
+ 1990  cd /home
+ 1991  ls -l
+ 1992  exit
+ 1993  cd ~/repos/rapa/projects/drone.wiki/
+ 1994  git pull
+ 1995  vim
+ 1996  du -sk /run
+ 1997  history > historyrapa.txt
